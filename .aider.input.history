@@ -1,0 +1,80 @@
+
+# 2025-11-21 14:21:35.751325
++Code the following app
++```
++Crypto Watchlist Lite — App Description
++
++Create a simple mini app called “Crypto Watchlist Lite”.
++The app allows users to manually create a personal watchlist of crypto assets.
++No external data, no internet access, and no Web3 actions are required.
++
++Core Features
++ 1. A text input field where the user can enter the name of a token/asset (e.g., BTC, ETH, SOL).
++ 2. A text input or short description field where the user can optionally add notes (e.g., “Long-term hold”, “Monitor news”, “Check later”).
++ 3. A button “Add to Watchlist” that adds the asset to a visible list.
++ 4. A list/table showing each added asset with:
++ • Asset name
++ • Notes (if provided)
++ 5. Each item in the list should include:
++ • A “Edit Notes” button opening a small dialog to change the notes
++ • A “Remove” button to delete the asset from the watchlist
++
++How the App Should Work
++ • User enters a token name and optional notes.
++ • Presses “Add to Watchlist”, and the item appears in the watchlist.
++ • User can update notes anytime using the edit button.
++ • User can remove any item from the list using the remove button.
++ • All data stays inside the app session with no external calls.
++
++UI Requirements
++ • Simple, clean layout with input fields at the top.
++ • Watchlist displayed below in a structured table or card format.
++ • Buttons must be clearly labeled and easy to use.
++ • No external API usage and no internet requests.
++
++Goal of the App
++
++Provide users with a lightweight, manual crypto watchlist that works entirely offline and allows quick organization of assets they want to monitor.
++```
++
++Generate an app logo and update the app metadata title and description.
+
+# 2025-11-21 14:21:35.752739
++Code the following app
++```
++Crypto Watchlist Lite — App Description
++
++Create a simple mini app called “Crypto Watchlist Lite”.
++The app allows users to manually create a personal watchlist of crypto assets.
++No external data, no internet access, and no Web3 actions are required.
++
++Core Features
++ 1. A text input field where the user can enter the name of a token/asset (e.g., BTC, ETH, SOL).
++ 2. A text input or short description field where the user can optionally add notes (e.g., “Long-term hold”, “Monitor news”, “Check later”).
++ 3. A button “Add to Watchlist” that adds the asset to a visible list.
++ 4. A list/table showing each added asset with:
++ • Asset name
++ • Notes (if provided)
++ 5. Each item in the list should include:
++ • A “Edit Notes” button opening a small dialog to change the notes
++ • A “Remove” button to delete the asset from the watchlist
++
++How the App Should Work
++ • User enters a token name and optional notes.
++ • Presses “Add to Watchlist”, and the item appears in the watchlist.
++ • User can update notes anytime using the edit button.
++ • User can remove any item from the list using the remove button.
++ • All data stays inside the app session with no external calls.
++
++UI Requirements
++ • Simple, clean layout with input fields at the top.
++ • Watchlist displayed below in a structured table or card format.
++ • Buttons must be clearly labeled and easy to use.
++ • No external API usage and no internet requests.
++
++Goal of the App
++
++Provide users with a lightweight, manual crypto watchlist that works entirely offline and allows quick organization of assets they want to monitor.
++```
++
++Generate an app logo and update the app metadata title and description.
